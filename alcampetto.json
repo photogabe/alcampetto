@@ -3155,5 +3155,49 @@
         "note": "Court surrounded by field maples, renovated in early September 2026, featuring a play area conceived, designed, and painted by 905lab."
       }
     }
+  },
+  {
+    "id": "073",
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "address": "Parco Giovanni Testori",
+    "city": "Milano",
+    "district": "Municipio 8",
+    "coordinates": {
+      "lat": 45.49883,
+      "lng": 9.15403
+    },
+    "hoops": 2,
+    "surface": "cemento",
+    "half_court": false,
+    "three_pt_line": false,
+    "fenced": false,
+    "lit": false,
+    "audio": "audio/073/073-beat.mp3",
+    "photos": [
+      {
+        "date": "2026-11-21",
+        "overview": "photos/073/2026-11-21/overview.webp",
+        "context": "photos/073/2026-11-21/context.webp",
+        "details": [
+          "photos/073/2026-11-21/hoop-1.webp",
+          "photos/073/2026-11-21/hoop-2.webp",
+          "photos/073/2026-11-21/surface.webp",
+          "photos/073/2026-11-21/alternative-hoop-view.webp",
+          "photos/073/2026-11-21/alternative-overview.webp",
+          "photos/073/2026-11-21/timetable.webp"
+        ]
+      }
+    ],
+    "i18n": {
+      "it": {
+        "nome": "Campetto di parco Giovanni Testori",
+        "note": "Campetto sprovvisto di linee di gioco, un canestro con retina e un altro con rete metallica quasi totalmente divelta. Tabelloni in buono stato. Nel complesso è un bel campetto in cui giocare."
+      },
+      "en": {
+        "nome": "Parco Giovanni Testori Basketball Court",
+        "note": "No playing lines for this court. One hoop has its net, while the other has a metal mesh that is almost entirely torn away. Backboards are in good condition. All in all it's a nice court to play on."
+      }
+    }
   }
 ]
