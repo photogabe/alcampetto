@@ -7,6 +7,7 @@
 # Cosa verifica:
 #   1. alcampetto.json rispetta la forma descritta in alcampetto.schema.json
 #   2. tutti i file foto/audio referenziati nel JSON esistono davvero sul disco
+#      e stanno nella cartella del loro campetto, e nessun id è ripetuto
 #   3. colors.json (file derivato coi colori dei manti) è allineato al dataset
 #   4. ogni audio ha il suo .peaks.json (derivato) aggiornato
 #   5. update.json (le notifiche di novità) rispetta update.schema.json
@@ -46,9 +47,10 @@ jobs:
       - name: Validate alcampetto.json against schema
         run: check-jsonschema --schemafile alcampetto.schema.json alcampetto.json
 
-      # Controllo 2: ogni foto/audio referenziato esiste davvero sul disco?
-      # In caso negativo, lo script elenca i file mancanti con il loro contesto.
-      - name: Verify asset paths
+      # Controllo 2: ogni foto/audio referenziato esiste davvero sul disco e
+      # sta nella cartella del suo campetto? Ogni campetto ha un id tutto suo?
+      # In caso negativo, lo script elenca i problemi con il loro contesto.
+      - name: Verify asset paths and unique ids
         run: python3 scripts/check-assets.py
 
       # Controllo 3: colors.json è allineato al dataset?
